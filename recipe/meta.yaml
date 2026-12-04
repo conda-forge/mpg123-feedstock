@@ -34,9 +34,9 @@ test:
   commands:
     - test -f $PREFIX/lib/libmpg123${SHLIB_EXT}  # [not win]
     - test -f $PREFIX/lib/libout123${SHLIB_EXT}  # [not win]
-    - if not exist %PREFIX%\\Library\\bin\\mpg123.dll exit 1  # [win]
+    - if not exist %PREFIX%\\Library\\bin\\libmpg123-0.dll exit 1  # [win]
     - if not exist %PREFIX%\\Library\\lib\\mpg123.lib exit 1  # [win]
-    - if not exist %PREFIX%\\Library\\bin\\out123.dll exit 1  # [win]
+    - if not exist %PREFIX%\\Library\\bin\\libout123-0.dll exit 1  # [win]
     - if not exist %PREFIX%\\Library\\lib\\out123.lib exit 1  # [win]
 
 about:
